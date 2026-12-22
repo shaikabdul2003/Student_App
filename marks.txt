@@ -1,1 +1,3 @@
-Englisg marks 20 maths 30
+English marks:20 
+maths 30
+telugu:10
