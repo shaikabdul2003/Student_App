@@ -1,3 +1,5 @@
 English marks:20 
 maths 30
 telugu:10
+studentname=sabber
+marks total 80%
